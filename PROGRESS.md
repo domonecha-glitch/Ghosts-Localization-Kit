@@ -26,3 +26,6 @@ v1.3 in progress: local full template extraction, public glossary, tool setup as
 ## v1.3
 Per-mode template workflow, public glossary, tool detection and new normalFont glyph slots implemented and tested. The local extraction produced 40,031 rows. Included the final multiplayer launcher's traced source snapshot and existing source-level compatibility fixes.
 Runtime: Ghost Stories cinematic marker verified. Prison Break and Point of Contact opened in the isolated copy, with no new dialogue marker confirmed. Restored both test patches and verified original hashes.
+
+## v1.3.1 packaging
+Separate LGPL library and source distribution; no localization feature changes. See Documentation/v1.3.1-Packaging.md for build verification results.

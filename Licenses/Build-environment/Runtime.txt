@@ -1,0 +1,4 @@
+CPython: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+OpenSSL: OpenSSL 3.0.16 11 Feb 2025
+OpenSSL source: https://github.com/openssl/openssl/tree/openssl-3.0.16
+Microsoft Visual C++ runtime redistributables, if included by the Windows Python runtime: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist

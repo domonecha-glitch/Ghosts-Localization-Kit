@@ -1,4 +1,4 @@
-# Ghosts Localization Kit — Full Edition v1.3
+# Ghosts Localization Kit — Full Edition v1.3.1
 
 Windows x64 localization editor and patch builder for Call of Duty: Ghosts (IW6). Maintained by ATB (3TB).
 
@@ -39,3 +39,7 @@ The build writes GLK.exe in the repository root. The optional launcher source sn
 GLK is [MIT licensed](LICENSE). The separate [IW6 launcher source snapshot](Launcher%20Source/GLK-NOTICE.md) retains its upstream GPL license and notices. See [third-party credits](Licenses/Third-party.txt) for AlterWare, X Labs, ZoneTool, x64-zt, GrayWolf, NodNuat Translator and packaged dependencies.
 
 This source tree and release archive contain no game fastfiles, game executables, game atlases, test patch or font file. Build patches using your own files and only distribute content you have permission to share. Call of Duty and Ghosts are marks of their respective owners. This is an independent project.
+
+## v1.3.1 packaging update
+
+Extract the entire archive, then open GLK.exe. `ThirdParty/python-bidi` is a required, separate LGPL component; see its NOTICE.md and the accompanying license texts. Do not move the executable alone. To rebuild, use Python 3.12 in a fresh virtual environment, install Source/requirements.txt and run Source/Build.ps1. No localization features have changed. The optional launcher directories are source snapshots only, not a verified source-to-binary build. Steam remains outside this release's tested scope. See the original compatibility and test reports for runtime limitations.

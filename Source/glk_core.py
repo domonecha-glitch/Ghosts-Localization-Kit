@@ -15,6 +15,13 @@ import zlib
 from collections import Counter, defaultdict
 
 import arabic_reshaper
+# GLK 1.3.1: LGPL component remains separate, readable and replaceable.
+import sys
+_glk_root = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent.parent
+_bidi_root = _glk_root / "ThirdParty" / "python-bidi"
+if not (_bidi_root / "bidi" / "algorithm.py").is_file():
+    raise ImportError("Extract the complete GLK release, including ThirdParty/python-bidi.")
+sys.path.insert(0, str(_bidi_root))
 from bidi.algorithm import get_display
 import bsdiff4
 from glk_sync import seed_from_arabic, synchronize

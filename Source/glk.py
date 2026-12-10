@@ -35,7 +35,7 @@ class Window:
         root.geometry("1200x740")
         self.search = tk.StringVar()
         self.filter = tk.StringVar(value="All Modes")
-        self.status = tk.StringVar(value="ATB (3TB)  |  Discord: maybeatb  |  TikTok: @xh4_h")
+        self.status = tk.StringVar(value="ATB (3TB)  |  python-bidi: LGPL-3.0+ (see Documentation)")
         self.draw()
 
     def tr(self, text):
@@ -538,7 +538,18 @@ def main():
     p.add_argument("--ui-smoke",type=Path)
     p.add_argument("--sync-smoke", type=Path)
     p.add_argument("--font-smoke", type=Path)
+    p.add_argument("--dependency-smoke", type=Path)
     a=p.parse_args()
+    if a.dependency_smoke:
+        import bidi.algorithm as b
+        from glk_core import RESHAPER
+        base = HOME if getattr(sys, "frozen", False) else HOME.parent
+        expected = (base / "ThirdParty" / "python-bidi").resolve()
+        assert Path(b.__file__).resolve().is_relative_to(expected)
+        value = b.get_display(RESHAPER.reshape("مرحبا بالعالم"))
+        assert value and value != "مرحبا بالعالم"
+        atomic(a.dependency_smoke, (str(Path(b.__file__).resolve()) + "\n" + value).encode("utf-8"))
+        return
     root=tk.Tk()
     window=Window(root)
     if a.font_smoke:

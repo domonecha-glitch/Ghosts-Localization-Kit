@@ -4,3 +4,5 @@ ZoneTool contributors and Joelrau: fastfile linking and x64-zt integration. Zone
 Kenshin9977, dest1yo, Scobalula and Wraith Archon contributors: GrayWolf and extraction lineage, GPL-3.0 for GrayWolf. https://github.com/Kenshin9977/GrayWolf
 NodNuat Translator: Thai localization project credit. Its own terms apply. GLK distributes none of its fonts, scripts or translations. https://www.nodnuattranslator.com/terms
 Python, Tcl/Tk and software dependencies: see the accompanying license files. Activision and Infinity Ward retain rights to the game and its assets.
+
+python-bidi 0.6.12: LGPL v3 or later; separate, replaceable pure-Python source, modified package initializer, original upstream source and notices in ThirdParty/python-bidi. GLK.exe excludes the bidi module. See ThirdParty/python-bidi/NOTICE.md. Other dependency notices are collected in Licenses/Build-environment.
