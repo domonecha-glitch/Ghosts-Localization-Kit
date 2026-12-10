@@ -1,0 +1,10 @@
+Extracted 9454 entries including 258 timed rows
+Selected Campaign / eng_patch_prologue / localize
+Selected Multiplayer / eng_patch_code_post_gfx_mp / localize
+Selected Extinction / eng_patch_mp_alien_beacon / localize
+Selected Multiplayer / eng_patch_mp_ca_behemoth / localize
+Selected Shared / eng_patch_common / subtitle
+CSV round trip, Arabic shaping, speaker color and wrap checks passed
+Font metric extraction passed
+5 FF passed VerifyZone and extract-back
+Bsdiff patch verify, apply, restore, and rejection of unknown SHA-256 passed

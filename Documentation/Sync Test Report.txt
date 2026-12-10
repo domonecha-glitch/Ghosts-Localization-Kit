@@ -1,0 +1,6 @@
+v1.1 new-functions-only regression
+PASS Arabic project reference seed. Target text remained empty.
+PASS Single edit synchronized two real IW6 FF variants, two HEX dictionaries and two literal Lua registrations in a disposable installation.
+PASS Changed FF verified by VerifyZone and extract-back inside the synchronization workflow.
+PASS Lua comments retained and restoration verified.
+PASS Conflicting edits and known dynamic Lua value rejected.

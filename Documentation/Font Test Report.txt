@@ -1,0 +1,3 @@
+PASS: TTF import into existing BC3 atlas slots, VerifyZone and exact font/metric re-extraction, Arabic atlas preview with RTL shaping and wrapping, LTR preview, a new en project with Arabic reference, one translated sample, isolated patch install and restoration.
+Unverified: presentation during gameplay; new glyph-slot allocation.
+PASS: MP atlas build, VerifyZone and exact extract-back.

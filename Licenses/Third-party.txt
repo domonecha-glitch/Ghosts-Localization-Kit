@@ -1,0 +1,6 @@
+ATB (3TB): GLK and the Arabic localization workflow.
+X Labs and AlterWare: IW6x / iw6-mod, GPL-3.0. https://git.alterware.dev/alterware/iw6-mod
+ZoneTool contributors and Joelrau: fastfile linking and x64-zt integration. ZoneTool upstream GPL-3.0. Consult the license of your exact binary/source release. https://github.com/ZoneTool/zonetool | https://github.com/Joelrau/x64-zt
+Kenshin9977, dest1yo, Scobalula and Wraith Archon contributors: GrayWolf and extraction lineage, GPL-3.0 for GrayWolf. https://github.com/Kenshin9977/GrayWolf
+NodNuat Translator: Thai localization project credit. Its own terms apply. GLK distributes none of its fonts, scripts or translations. https://www.nodnuattranslator.com/terms
+Python, Tcl/Tk and software dependencies: see the accompanying license files. Activision and Infinity Ward retain rights to the game and its assets.

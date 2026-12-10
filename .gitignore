@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/GLK.exe
+*.glkpatch
+*.glkfont
+*.glk.json
+*.ff
+*.pak
+*.bik
+*.bk2

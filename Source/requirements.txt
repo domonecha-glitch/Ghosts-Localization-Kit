@@ -1,0 +1,5 @@
+bsdiff4==1.4.4
+arabic-reshaper==3.0.1
+python-bidi==0.6.12
+pyinstaller==6.22.3
+Pillow==13.0.0

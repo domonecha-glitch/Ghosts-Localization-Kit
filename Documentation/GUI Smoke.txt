@@ -1,0 +1,1 @@
+Tk GUI startup and Arabic toggle passed

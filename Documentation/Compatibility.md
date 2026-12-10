@@ -1,0 +1,6 @@
+# Compatibility and existing fixes
+
+- GLK synchronizes supported inline FF records, existing HEX entries and recognized literal Lua calls. It leaves loader code and ordering intact. The included IW6 source looks up registered Lua overrides before calling the original string lookup. The runtime test checks the final display, while the actual winning source and HEX ordering were not traced.
+- Existing campaign routing, console and FOV code is represented in the optional GPL snapshot under src/client/component. Use the existing fixes in your own compatible game installation. GLK patches inspect base hashes and preserve unrelated files. No new launcher or external executable was built for this release.
+- The runtime comparison covers an IW6 campaign menu and selected Latin glyphs in existing BC3 slots. Gameplay dialogue and Arabic RTL at runtime, MP/Extinction rendering, Steam compatibility, signed fastfiles, OTF import, new glyph slots and other atlas formats remain outside this runtime verification.
+- The test used the pre-existing launcher from a separate local installation copy. Exact source-to-binary equivalence was not established. Omitted assets and dependency trees prevent a standalone launcher rebuild from this package alone.
